@@ -4,7 +4,7 @@ pythonのos情報表示
 
 * 表示項目
   - uname
-  - id情報
+  - id情報  
     uid、gid、groups、egid、euid  
   - devnull
   - login
