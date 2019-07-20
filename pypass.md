@@ -1,6 +1,23 @@
 pypass
 ======
+pythonのgetpass情報を表示
 
-## クラス図 ##
+* 表示項目
+  - getuser
+  
+* 使い方  
+$ pyuser
 
-## シーケンス図 ##
+* 出力サンプル  
+
+<pre>
+$ pyuser
+sira
+</pre>
+
+* クラス図  
+![pypass](https://github.com/siranovel/pythontool/blob/master/images/pkgPyPass.jpg)
+
+* シーケンス図  
+![pypass](https://github.com/siranovel/pythontool/blob/master/images/sdPyPass.jpg)
+
